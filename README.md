@@ -24,3 +24,7 @@ An application for requesting expenses and approving them, depending on the amou
 `.NET` `EF Core` `React` `TypeScript` `Tailwind CSS`
 
 <a href="https://github.com/JorgeLogan/ApprovalFlow"><img src="https://raw.githubusercontent.com/JorgeLogan/ApprovalFlow/main/docs/screenshots/en/list-light.png" width="560" alt="List of expense requests, with two waiting for a decision from the manager" /></a>
+
+## Say hello
+
+Questions or ideas about the projects, or just want to talk about games? Write to me at [jorgealvce@gmail.com](mailto:jorgealvce@gmail.com).

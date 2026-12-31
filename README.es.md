@@ -24,3 +24,7 @@ Una aplicación para solicitar gastos y aprobarlos según el importe y el rol de
 `.NET` `EF Core` `React` `TypeScript` `Tailwind CSS`
 
 <a href="https://github.com/JorgeLogan/ApprovalFlow/blob/main/README.es.md"><img src="https://raw.githubusercontent.com/JorgeLogan/ApprovalFlow/main/docs/screenshots/es/list-light.png" width="560" alt="Lista de solicitudes de gasto, con dos que esperan la decisión del responsable" /></a>
+
+## Saluda
+
+¿Dudas o ideas sobre los proyectos, o simplemente te apetece hablar de videojuegos? Escríbeme a [jorgealvce@gmail.com](mailto:jorgealvce@gmail.com).
