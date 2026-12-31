@@ -27,4 +27,4 @@ An application for requesting expenses and approving them, depending on the amou
 
 ## Say hello
 
-Questions or ideas about the projects, or just want to talk about games? Write to me at [jorgealvce@gmail.com](mailto:jorgealvce@gmail.com).
+Like what you see? Got an idea, or something you'd do differently? Don't be shy, drop me a line: [jorgealvce@gmail.com](mailto:jorgealvce@gmail.com)

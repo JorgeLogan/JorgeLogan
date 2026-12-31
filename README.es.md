@@ -27,4 +27,4 @@ Una aplicación para solicitar gastos y aprobarlos según el importe y el rol de
 
 ## Saluda
 
-¿Dudas o ideas sobre los proyectos, o simplemente te apetece hablar de videojuegos? Escríbeme a [jorgealvce@gmail.com](mailto:jorgealvce@gmail.com).
+¿Te mola el rollo? ¿Tienes alguna idea o le harías alguna reforma a algo? No dudes en ponerte en contacto: [jorgealvce@gmail.com](mailto:jorgealvce@gmail.com)
